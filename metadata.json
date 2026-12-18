@@ -1,0 +1,6 @@
+{
+  "name": "MedOps Analytics — Hospital Operations Intelligence",
+  "description": "Hospital operations analytics dashboard with demand heatmaps, staff workload tracking, bottleneck detection, time-series forecasting, and a grounded AI analytics assistant.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
